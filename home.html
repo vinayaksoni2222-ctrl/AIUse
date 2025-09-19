@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🏠 Home Page for Pandit Rajesh Sharma Ji – Vedic Hindu Priest</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            background: linear-gradient(120deg, #f8fafc 0%, #e0e7ff 100%);
+        }
+        .main-navbar {
+            background: #7c3aed;
+            color: #fff;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.08rem;
+            box-shadow: 0 2px 8px #e0e7ff;
+        }
+        .main-navbar a {
+            color: #fff;
+            text-decoration: none;
+            padding: 18px 22px;
+            display: inline-block;
+            transition: background 0.2s, color 0.2s;
+            border-radius: 6px;
+        }
+        .main-navbar a:hover {
+            background: #a78bfa;
+            color: #312e81;
+        }
+        .hero-section {
+            background: #fff;
+            padding: 38px 0 28px 0;
+            text-align: center;
+            border-bottom: 2px solid #7c3aed;
+        }
+        .hero-title {
+            font-size: 2.2rem;
+            color: #fff;
+            font-weight: bold;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: #312e81;
+            margin-bottom: 20px;
+        }
+        .hero-img {
+            width: 320px;
+            border-radius: 16px;
+            box-shadow: 0 4px 18px #a5b4fc;
+            margin-bottom: 20px;
+        }
+        .hero-offer {
+            font-size: 1.3rem;
+            color: #ea580c;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+        .hero-btn {
+            background: linear-gradient(90deg, #7c3aed 60%, #a78bfa 100%);
+            color: #fff;
+            border: none;
+            padding: 15px 36px;
+            border-radius: 8px;
+            font-size: 1.13rem;
+            cursor: pointer;
+            margin-top: 12px;
+            box-shadow: 0 2px 12px #a5b4fc;
+            font-weight: 600;
+            transition: background 0.2s;
+        }
+        .hero-btn:hover {
+            background: linear-gradient(90deg, #a78bfa 60%, #7c3aed 100%);
+            color: #312e81;
+        }
+    </style>
+</head>
+<body>
+    <div class="header" style="background:#fff; box-shadow:0 2px 8px #e3f2fd; padding:0;">
+        <div style="display:flex; align-items:center; justify-content:space-between; max-width:1200px; margin:0 auto; padding:18px 0 8px 0;">
+            <div style="display:flex; align-items:center;">
+                <div style="width:44px; height:44px; background:#6c47ad; border-radius:8px; display:flex; align-items:center; justify-content:center; margin-right:14px;">
+                    <span style="font-size:2rem; color:#fff;">🕉️</span>
+                </div>
+                <span style="font-family:'Segoe UI',Arial,sans-serif; font-size:2.1rem; color:#1565c0; font-weight:700; letter-spacing:2px;">PANDIT.COM</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:18px;">
+                <input type="text" placeholder="Search product" style="padding:9px 18px; border-radius:7px; border:1px solid #b3c6e7; font-size:1.08rem; min-width:220px; box-shadow:0 1px 4px #e3f2fd;">
+                <button style="padding:9px 28px; border-radius:7px; border:none; background:#1565c0; color:#fff; font-size:1.08rem; cursor:pointer; font-weight:600; box-shadow:0 2px 8px #b3c6e7; transition:background 0.2s;" onclick="document.getElementById('loginModal').style.display='block'">Login</button>
+                <button style="padding:9px 28px; border-radius:7px; border:1.5px solid #1565c0; background:#fff; color:#1565c0; font-size:1.08rem; cursor:pointer; font-weight:600; box-shadow:0 2px 8px #e3f2fd; transition:background 0.2s;">Wishlist</button>
+            </div>
+        </div>
+        <!-- Login Modal -->
+        <div id="loginModal" style="display:none; position:fixed; z-index:1000; left:0; top:0; width:100%; height:100%; overflow:auto; background:rgba(21,101,192,0.12);">
+            <div style="background:#fff; margin:7% auto; padding:38px 32px 28px 32px; border-radius:16px; box-shadow:0 8px 32px #b3c6e7; width:370px; max-width:95vw; position:relative;">
+                <span style="color:#aaa; position:absolute; top:16px; right:22px; font-size:32px; font-weight:bold; cursor:pointer; transition:color 0.2s;" onmouseover="this.style.color='#1565c0'" onmouseout="this.style.color='#aaa'" onclick="document.getElementById('loginModal').style.display='none'">&times;</span>
+                <h2 style="color:#1565c0; margin-bottom:22px; font-size:1.6rem; text-align:center; font-weight:700; letter-spacing:1px;">Login</h2>
+                <div style="background:#e3f2fd; padding:12px 18px; border-radius:8px; margin-bottom:18px; font-size:1rem; color:#1565c0; text-align:center;">
+                    <strong>Demo Username:</strong> <span style="color:#333;">pandit</span> &nbsp;|&nbsp; <strong>Password:</strong> <span style="color:#333;">12345</span>
+                </div>
+                <form id="loginForm">
+                    <label for="username" style="font-weight:600; color:#1565c0;">Username</label>
+                    <input type="text" id="username" name="username" required style="width:100%; margin-bottom:14px; padding:10px; border-radius:6px; border:1px solid #b3c6e7; font-size:1rem;">
+                    <label for="password" style="font-weight:600; color:#1565c0;">Password</label>
+                    <input type="password" id="password" name="password" required style="width:100%; margin-bottom:20px; padding:10px; border-radius:6px; border:1px solid #b3c6e7; font-size:1rem;">
+                    <button type="submit" style="background:#1565c0; color:#fff; border:none; padding:12px 0; border-radius:7px; font-size:1.08rem; cursor:pointer; width:100%; font-weight:600; box-shadow:0 2px 8px #b3c6e7;">Login</button>
+                </form>
+                <div id="loginMessage" style="margin-top:14px; text-align:center;"></div>
+            </div>
+        </div>
+        <nav class="main-navbar">
+            <a href="home.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="services.html">Services</a>
+            <a href="consultancy.html">Consultancy</a>
+            <a href="horoscope.html">Horoscope</a>
+            <a href="remedy.html">Free Remedy Calculator</a>
+            <a href="courses.html">Courses</a>
+            <a href="membership.html">Membership Plans</a>
+            <a href="blog.html">Blogs</a>
+            <a href="#">Press Release</a>
+        </nav>
+    </div>
+    <div class="hero-section">
+        <div class="hero-title">Buy Any Product & Get Pitra Dosh Yantra</div>
+        <div class="hero-subtitle">Special Offer: <span style="color:#c62828; font-weight:bold;">₹99.83</span> <span style="text-decoration:line-through; color:#888; font-size:1rem;">₹393</span></div>
+        <img src="images/puja1.jpg" alt="Pandit Ji performing a puja" class="hero-img">
+        <div class="hero-offer">Best Price • Limited Time Offer</div>
+        <button class="hero-btn" onclick="window.location.href='booking.html'">Book a Puja Now</button>
+    </div>
+    <div style="max-width:700px; margin:32px auto 0 auto;">
+        <div style="background:#f3f4f6; border-radius:14px; box-shadow:0 2px 12px #e0e7ff; padding:28px 24px; margin-bottom:32px; text-align:center;">
+            <h2 style="color:#d97706; margin-bottom:18px; font-size:1.4rem;">Hanuman Chalisa & Bajrang Baan</h2>
+            <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:32px;">
+                <div style="background:#fff; border-radius:10px; box-shadow:0 1px 6px #e0e7ff; padding:18px 16px; min-width:220px;">
+                    <h3 style="color:#7c3aed; margin-bottom:10px; font-size:1.1rem;">Hanuman Chalisa</h3>
+                    <a href="#" style="color:#ff8800; text-decoration:underline; font-weight:500; font-size:0.44rem;" onclick="document.getElementById('chalisaModal').style.display='block'">Read Hanuman Chalisa</a>
+                </div>
+                <div style="background:#fff; border-radius:10px; box-shadow:0 1px 6px #e0e7ff; padding:18px 16px; min-width:220px;">
+                    <h3 style="color:#7c3aed; margin-bottom:10px; font-size:1.1rem;">Bajrang Baan</h3>
+                    <a href="#" style="color:#ff8800; text-decoration:underline; font-weight:500; font-size:0.44rem;" onclick="document.getElementById('baanModal').style.display='block'">Read Bajrang Baan</a>
+<!-- Hanuman Chalisa Modal -->
+<div id="chalisaModal" style="display:none; position:fixed; z-index:1001; left:0; top:0; width:100%; height:100%; overflow:auto; background:rgba(60,60,60,0.18);">
+    <div style="background:#fff; margin:4% auto; padding:32px 24px 24px 24px; border-radius:16px; box-shadow:0 8px 32px #a5b4fc; width:420px; max-width:95vw; position:relative;">
+        <span style="color:#aaa; position:absolute; top:12px; right:18px; font-size:32px; font-weight:bold; cursor:pointer; transition:color 0.2s;" onmouseover="this.style.color='#7c3aed'" onmouseout="this.style.color='#aaa'" onclick="document.getElementById('chalisaModal').style.display='none'">&times;</span>
+    <h2 style="color:#ff8800; margin-bottom:14px; text-align:center; font-size:1.15rem; font-weight:700;">Hanuman Chalisa</h2>
+        <div style="max-height:60vh; overflow-y:auto; font-size:1.05rem; color:#312e81;">
+            <p>
+श्रीगुरु चरन सरोज रज, निज मनु मुकुर सुधारि।<br>
+बरनऊं रघुबर बिमल जसु, जो दायक फल चारि॥<br>
+बुद्धिहीन तनु जानिके, सुमिरौं पवन-कुमार।<br>
+बल बुद्धि विद्या देहु मोहिं, हरहु कलेश विकार॥<br><br>
+
+जय हनुमान ज्ञान गुन सागर।<br>
+जय कपीस तिहुँ लोक उजागर॥<br>
+राम दूत अतुलित बल धामा।<br>
+अंजनि-पुत्र पवनसुत नामा॥<br>
+महाबीर बिक्रम बजरंगी।<br>
+कुमति निवार सुमति के संगी॥<br>
+कंचन बरन बिराज सुबेसा।<br>
+कानन कुण्डल कुँचित केसा॥<br>
+हाथ बज्र औ ध्वजा बिराजै।<br>
+काँधे मूँज जनेऊ साजै॥<br>
+संकर सुवन केसरी नंदन।<br>
+तेज प्रताप महा जग वंदन॥<br>
+विद्यावान गुनी अति चातुर।<br>
+राम काज करिबे को आतुर॥<br>
+प्रभु चरित्र सुनिबे को रसिया।<br>
+राम लखन सीता मन बसिया॥<br>
+सूक्ष्म रूप धरि सियहिं दिखावा।<br>
+बिकट रूप धरि लंक जरावा॥<br>
+भीम रूप धरि असुर संहारे।<br>
+रामचंद्र के काज संवारे॥<br>
+लाय सजीवन लखन जियाए।<br>
+श्रीरघुबीर हरषि उर लाए॥<br>
+रघुपति कीन्ही बहुत बड़ाई।<br>
+तुम मम प्रिय भरतहि सम भाई॥<br>
+सहस बदन तुम्हरो जस गावैं।<br>
+अस कहि श्रीपति कंठ लगावैं॥<br>
+सनकादिक ब्रह्मादि मुनीसा।<br>
+नारद सारद सहित अहीसा॥<br>
+यम कुबेर दिगपाल जहाँ ते।<br>
+कवि कोबिद कहि सके कहाँ ते॥<br>
+तुम उपकार सुग्रीवहिं कीन्हा।<br>
+राम मिलाय राजपद दीन्हा॥<br>
+तुम्हरो मंत्र बिभीषण माना।<br>
+लंकेश्वर भए सब जग जाना॥<br>
+जुग सहस्त्र जोजन पर भानू।<br>
+लील्यो ताहि मधुर फल जानू॥<br>
+प्रभु मुद्रिका मेलि मुख माही।<br>
+जलधि लाँघि गये अचरज नाही॥<br>
+दुर्गम काज जगत के जेते।<br>
+सुगम अनुग्रह तुम्हरे तेते॥<br>
+राम दुआरे तुम रखवारे।<br>
+होत न आज्ञा बिनु पैसारे॥<br>
+सब सुख लहै तुम्हारी सरना।<br>
+तुम रक्षक काहू को डरना॥<br>
+आपन तेज सम्हारो आपै।<br>
+तीनों लोक हाँक ते काँपै॥<br>
+भूत पिशाच निकट नहिं आवै।<br>
+महाबीर जब नाम सुनावै॥<br>
+नासै रोग हरै सब पीरा।<br>
+जपत निरंतर हनुमत बीरा॥<br>
+संकट ते हनुमान छुड़ावै।<br>
+मन क्रम बचन ध्यान जो लावै॥<br>
+सब पर राम तपस्वी राजा।<br>
+तिन के काज सकल तुम साजा॥<br>
+और मनोरथ जो कोई लावै।<br>
+सोइ अमित जीवन फल पावै॥<br>
+चारों जुग परताप तुम्हारा।<br>
+है परसिद्ध जगत उजियारा॥<br>
+साधु संत के तुम रखवारे।<br>
+असुर निकंदन राम दुलारे॥<br>
+अष्ट सिद्धि नौ निधि के दाता।<br>
+अस बर दीन जानकी माता॥<br>
+राम रसायन तुम्हरे पासा।<br>
+सदा रहो रघुपति के दासा॥<br>
+तुम्हरे भजन राम को पावै।<br>
+जनम जनम के दुख बिसरावै॥<br>
+अंतकाल रघुबर पुर जाई।<br>
+जहाँ जन्म हरि-भक्त कहाई॥<br>
+और देवता चित्त न धरई।<br>
+हनुमत सेइ सर्ब सुख करई॥<br>
+संकट कटै मिटै सब पीरा।<br>
+जो सुमिरै हनुमत बलबीरा॥<br>
+जय जय जय हनुमान गोसाईं।<br>
+कृपा करहु गुरुदेव की नाईं॥<br>
+जो सत बार पाठ कर कोई।<br>
+छूटहि बंदि महा सुख होई॥<br>
+जो यह पढ़ै हनुमान चालीसा।<br>
+होय सिद्धि साखी गौरीसा॥<br>
+तुलसीदास सदा हरि चेरा।<br>
+कीजै नाथ हृदय मह डेरा॥<br>
+पवन तनय संकट हरन, मंगल मूरति रूप।<br>
+राम लखन सीता सहित, हृदय बसहु सुर भूप॥
+            </p>
+        </div>
+    </div>
+</div>
+<!-- Bajrang Baan Modal -->
+<div id="baanModal" style="display:none; position:fixed; z-index:1001; left:0; top:0; width:100%; height:100%; overflow:auto; background:rgba(60,60,60,0.18);">
+    <div style="background:#fff; margin:4% auto; padding:32px 24px 24px 24px; border-radius:16px; box-shadow:0 8px 32px #a5b4fc; width:420px; max-width:95vw; position:relative;">
+        <span style="color:#aaa; position:absolute; top:12px; right:18px; font-size:32px; font-weight:bold; cursor:pointer; transition:color 0.2s;" onmouseover="this.style.color='#7c3aed'" onmouseout="this.style.color='#aaa'" onclick="document.getElementById('baanModal').style.display='none'">&times;</span>
+    <h2 style="color:#ff8800; margin-bottom:14px; text-align:center; font-size:1.15rem; font-weight:700;">Bajrang Baan</h2>
+        <div style="max-height:60vh; overflow-y:auto; font-size:1.05rem; color:#312e81;">
+            <p>
+श्री बजरंग बाण
+श्री हनुमान जी की वंदना
+जय हनुमंत संत हितकारी।<br>
+सुन लीजै प्रभु अरज हमारी॥<br>
+जन के काज विलंब न कीजै।<br>
+आतुर दौरि महा सुख दीजै॥<br>
+जैसे कूदि सिंधु महि पारा।<br>
+सुरसा बदन पैठि विस्तारा॥<br>
+आगे जाय बिमोचन लाये।<br>
+मातु जानकी को सुख दाये॥<br>
+लक्ष्मण मूर्छित पड़े सुकाही।<br>
+श्री रघुबीर हरषि उर लाही॥<br>
+राम काज कीन्हे बिनु मोहि।<br>
+कहाँ मिलत जीवन फल सोई॥<br>
+पाय विभीषण सुमति बताई।<br>
+लंका जारि सीता सुधि लाई॥<br>
+लक्ष्मण मूर्छित पड़े सुकाही।<br>
+श्री रघुबीर हरषि उर लाही॥<br>
+राम काज कीन्हे बिनु मोहि।<br>
+कहाँ मिलत जीवन फल सोई॥<br>
+पाय विभीषण सुमति बताई।<br>
+लंका जारि सीता सुधि लाई॥<br>
+लक्ष्मण मूर्छित पड़े सुकाही।<br>
+श्री रघुबीर हरषि उर लाही॥<br>
+राम काज कीन्हे बिनु मोहि।<br>
+कहाँ मिलत जीवन फल सोई॥<br>
+पाय विभीषण सुमति बताई।<br>
+लंका जारि सीता सुधि लाई॥<br>
+जय जय जय हनुमान गोसाईं।<br>
+कृपा करहु गुरुदेव की नाईं॥<br>
+जो सत बार पाठ कर कोई।<br>
+छूटहि बंदि महा सुख होई॥<br>
+जो यह पढ़ै बजरंग बाण।<br>
+होय सिद्धि साखी गौरीसा॥<br>
+तुलसीदास सदा हरि चेरा।<br>
+कीजै नाथ हृदय मह डेरा॥<br>
+संकट कटै मिटै सब पीरा।<br>
+जो सुमिरै हनुमत बलबीरा॥
+            </p>
+        </div>
+    </div>
+</div>
+                </div>
+            </div>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:38px; max-width:1100px; margin:0 auto;">
+            <div style="text-align:center;">
+                <img src="images/rudraksha.jpg" alt="" style="width:90px; height:90px; border-radius:50%; object-fit:cover; box-shadow:0 2px 8px #ccc;">
+                <div style="margin-top:8px; font-weight:500;">Rudraksha</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="images/tantra.jpg" alt="" style="width:90px; height:90px; border-radius:50%; object-fit:cover; box-shadow:0 2px 8px #ccc;">
+                <div style="margin-top:8px; font-weight:500;">Tantra</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="images/zodiac.jpg" alt="" style="width:90px; height:90px; border-radius:50%; object-fit:cover; box-shadow:0 2px 8px #ccc;">
+                <div style="margin-top:8px; font-weight:500;">Zodiac</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="images/study.jpg" alt="" style="width:90px; height:90px; border-radius:50%; object-fit:cover; box-shadow:0 2px 8px #ccc;">
+                <div style="margin-top:8px; font-weight:500;">Study</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="images/wealth.jpg" alt="" style="width:90px; height:90px; border-radius:50%; object-fit:cover; box-shadow:0 2px 8px #ccc;">
+                <div style="margin-top:8px; font-weight:500;">Wealth</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="images/money.jpg" alt="" style="width:90px; height:90px; border-radius:50%; object-fit:cover; box-shadow:0 2px 8px #ccc;">
+                <div style="margin-top:8px; font-weight:500;">Money</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="images/business.jpg" alt="" style="width:90px; height:90px; border-radius:50%; object-fit:cover; box-shadow:0 2px 8px #ccc;">
+                <div style="margin-top:8px; font-weight:500;">Business</div>
+            </div>
+            <div style="text-align:center;">
+                <img src="images/relationship.jpg" alt="" style="width:90px; height:90px; border-radius:50%; object-fit:cover; box-shadow:0 2px 8px #ccc;">
+                <div style="margin-top:8px; font-weight:500;">Relationship</div>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="section">
+            <h2>Brief Introduction</h2>
+            <p>Pandit Rajesh Sharma Ji is a renowned Vedic Hindu priest with over 20 years of experience in performing sacred rituals, pujas, havans, and spiritual ceremonies. He is known for his deep understanding of Vedic scriptures, personalized approach, and dedication to preserving traditional values. Pandit Ji has guided countless families and individuals through auspicious occasions, ensuring every ceremony is performed with devotion and authenticity.</p>
+        </div>
+        <div class="section" style="text-align:center;">
+            <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:10px;">
+                <a href="about.html" class="btn">About Pandit Ji</a>
+                <a href="services.html" class="btn">Services Offered</a>
+                <a href="gallery.html" class="btn">Photo Gallery</a>
+                <a href="testimonials.html" class="btn">Testimonials</a>
+                <a href="booking.html" class="btn">Book/Appointment</a>
+                <a href="contact.html" class="btn">Contact</a>
+                <a href="blog.html" class="btn">Blog</a>
+            </div>
+        </div>
+    </div>
+<script>
+// Login modal close on outside click
+window.onclick = function(event) {
+    var modal = document.getElementById('loginModal');
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+// Login form
+if(document.getElementById('loginForm')) {
+    document.getElementById('loginForm').onsubmit = function(e) {
+        e.preventDefault();
+        document.getElementById('loginMessage').innerHTML = '<span style="color:green;">Login successful (demo only)</span>';
+        setTimeout(function(){
+            document.getElementById('loginModal').style.display = 'none';
+            document.getElementById('loginMessage').innerHTML = '';
+        }, 1200);
+        this.reset();
+    }
+}
+</script>
+<script>
+// Close modals on outside click
+window.onclick = function(event) {
+    var chalisa = document.getElementById('chalisaModal');
+    var baan = document.getElementById('baanModal');
+    if (event.target == chalisa) chalisa.style.display = "none";
+    if (event.target == baan) baan.style.display = "none";
+}
+</script>
+</body>
+</html>
